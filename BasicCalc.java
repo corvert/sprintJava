@@ -16,7 +16,12 @@ public class BasicCalc {
      }else if(op == '*'){
         return a*b;
      }else if (op == '%'){
+        if (b!=0){
      return a%b;
+        }
+        else{
+            return 0;
+        }
      }
      return 0;
     }
