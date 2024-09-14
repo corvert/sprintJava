@@ -8,10 +8,10 @@ public class BasicCalc {
      } else if (op == '-'){
         return a-b;
      } else if (op == '/'){
-        if (op!=0){
-        return a/b;
-        }else{
-            return 0;
+        if (b==0){
+        return 0;
+    } else {
+            return a/b;
         }
      }else if(op == '*'){
         return a*b;
