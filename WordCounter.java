@@ -5,6 +5,9 @@ public class WordCounter {
         if (sentence.isEmpty()){
             return 0;
         }
+        if (sentence == " "){
+            return 0;
+        }
 
         int countWords = 1;
      
