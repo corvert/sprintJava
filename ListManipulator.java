@@ -6,16 +6,15 @@ public class ListManipulator {
 
     public List<String> manipulateList(List<String> list) {
 
-        list.isEmpty();
+        if (!list.isEmpty()) {
 
-        list.remove(list.size()-1);
-        list.set(list.size()-1, "The size of the list is " + list.size());
-        list.add("last");
-        list.set(0, "first");
+            list.remove(list.size() - 1);
+            list.set(list.size() - 1, "The size of the list is " + list.size());
+            list.add("last");
+            list.set(0, "first");
 
-
-
-
+            return list;
+        }
         return list;
     }
 
