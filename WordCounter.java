@@ -5,18 +5,21 @@ public class WordCounter {
         if (sentence.isEmpty() || sentence == null){
             return 0;
         }
-      
-        if (sentence == ""){
-            return 0;
-        }
+  
 
-        int countWords = 1;
+        int countWords = 0;
+        boolean isWord = false;
      
         for (int i = 0; i < sentence.length(); i++) {
            
-            if ((sentence.charAt(i) == ' ') && (sentence.charAt(i+1) != ' ')) {
+          if (Character.isLetter(sentence.charAt(i))){
+            if(!isWord){
+                isWord = true;
                 countWords++;
             }
+          }else{
+            isWord = false;
+          }
 
         }
 
