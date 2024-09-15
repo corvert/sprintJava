@@ -6,6 +6,10 @@ public class ListManipulator {
 
     public List<String> manipulateList(List<String> list) {
 
+        if (list.size() == 1){
+            return list;
+        }
+
         if (!list.isEmpty()) {
 
             list.remove(list.size() - 1);
