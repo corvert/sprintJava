@@ -5,7 +5,7 @@ public class WordCounter {
         if (sentence.isEmpty()){
             return 0;
         }
-        if (sentence == " "){
+        if (sentence.isBlank()){
             return 0;
         }
 
