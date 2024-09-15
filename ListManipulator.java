@@ -7,6 +7,7 @@ public class ListManipulator {
     public List<String> manipulateList(List<String> list) {
 
         if (list.size() == 1){
+            list.set(0, "first");
             return list;
         }
 
