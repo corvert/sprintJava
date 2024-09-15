@@ -2,6 +2,9 @@ package sprint;
 
 public class WordCounter {
     public int countWords(String sentence) {
+        if (sentence.isEmpty()){
+            return 0;
+        }
 
         int countWords = 1;
      
