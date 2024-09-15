@@ -6,6 +6,11 @@ public class ListManipulator {
 
     public List<String> manipulateList(List<String> list) {
 
+        if(list.isEmpty()){
+            list.add("first");
+            return list;
+        }
+
         if (list.size() == 1){
             list.set(0, "first");
             return list;
