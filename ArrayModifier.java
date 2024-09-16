@@ -13,25 +13,23 @@ public class ArrayModifier {
          * }
          */
 
-         if (index1 < 0 && index2 < 0){
+        if (index1 < 0 && index2 < 0) {
             return list;
-         }
+        }
 
-         if (index1 < 0) {
+        if (index1 < 0) {
             index1 = 0;
-         }
-         if (index2 > list.size()) {
+        }
+        if (index2 > list.size()) {
             index2 = list.size();
-         }
+        }
 
-        if (index1 > index2){
+        if (index1 > index2) {
             int temp = index1;
             index1 = index2;
             index2 = temp;
 
         }
-
-  
 
         list.subList(index1, index2 - 1).clear();
         ;
