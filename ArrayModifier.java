@@ -31,7 +31,7 @@ public class ArrayModifier {
 
         }
 
-        list.subList(index1, index2 - 1).clear();
+        list.subList(index1, index2).clear();
         ;
 
         return list;
