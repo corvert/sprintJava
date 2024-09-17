@@ -10,7 +10,7 @@ public class StringToIntConverter {
     public List<Integer> convertStringListToIntList(List<String> input) {
        
         return input.stream().map(Integer::parseInt)
-        .map(i->Math.abs(i))
+        //.map(i->Math.abs(i))
         .collect(Collectors.toList());
     }
     
