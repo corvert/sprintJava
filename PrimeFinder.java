@@ -9,7 +9,7 @@ public class PrimeFinder {
 
         List<Integer> primeNumbers = new ArrayList<>();
 
-        for (int i = 2; i < limit; i++) {
+        for (int i = 2; i <= limit; i++) {
             if (isPrime(i)) {
                 primeNumbers.add(i);
 
